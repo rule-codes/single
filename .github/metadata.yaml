@@ -1,0 +1,8 @@
+description: "A single-element container holding exactly one element, for copyable, move-only, and non-escaping types."
+topics:
+  - primitives
+  - container
+homepage: "https://rule.codes"
+readme:
+  family: E
+layer: atoms

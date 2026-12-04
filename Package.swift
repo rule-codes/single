@@ -12,10 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Single", targets: ["Single"]),
-
-        .library(name: "Single Foundation Integration", targets: ["Single Foundation Integration"]),
-        .library(name: "Single Test Support", targets: ["Single Test Support"]),
+        .library(name: "Single", targets: ["Single"])
     ],
     dependencies: [],
     targets: [
@@ -24,26 +21,10 @@ let package = Package(
             dependencies: [],
             path: "Sources/Single"
         ),
-
-        .target(
-            name: "Single Foundation Integration",
-            dependencies: [
-                .target(name: "Single")
-            ],
-            path: "Sources/Single Foundation Integration"
-        ),
-        .target(
-            name: "Single Test Support",
-            dependencies: [
-                .target(name: "Single")
-            ],
-            path: "Tests/Support"
-        ),
         .testTarget(
             name: "Single Tests",
             dependencies: [
-                .target(name: "Single"),
-                .target(name: "Single Test Support"),
+                .target(name: "Single")
             ],
             path: "Tests/Single Tests"
         ),

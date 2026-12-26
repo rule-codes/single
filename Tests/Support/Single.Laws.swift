@@ -2,7 +2,6 @@ public import Single
 
 extension Single where Element: ~Copyable & ~Escapable {
 
-    @frozen
     public enum Laws {}
 }
 
